@@ -13,9 +13,3 @@ The CLI reads the puzzle date and prompts from `/api/today`, then fetches `/api/
 Krillion rewards rarer answers.[3] The CLI sorts by ascending reported pick count, breaking ties alphabetically (case-insensitive). Counts are a snapshot and do not guarantee acceptance or an exact in-game score. A prompt with no reported picks is labeled as such.
 
 Run the tests with `python3 -m unittest -v`.
-
-## Sources
-
-[1] https://krillion.io/api/today
-[2] https://krillion.io/api/answer-popularity?date=2026-12-01
-[3] https://krillion.io
