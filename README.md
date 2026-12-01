@@ -1,4 +1,4 @@
-# Krillion CLI
+# Krillion Key
 
 Show the least-picked answers listed for today's Krillion prompts. Requires Python 3.8+ and an internet connection. No dependencies, login, or setup.
 
